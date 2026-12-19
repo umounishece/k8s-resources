@@ -5,3 +5,8 @@ metadata:
   namespace:
   labels:
   annotations:
+data:
+  course: devops
+  training: kubernetes
+  trainer: siva
+  is_live: "true"
