@@ -1,2 +1,2 @@
 1. write a sample pod definition in YAML?
-  start with namespace, pod name, labels, and then define a container with its name, image, and port.
+  start with namespace, pod name, labels, anootations and then define a container with its name, image, and port.
