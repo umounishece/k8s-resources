@@ -1,0 +1,31 @@
+apiVersion: v1
+kind: service
+metadata:
+  name: pod-service
+  # service will go and find pods with below selector labels
+  selector:
+    project: roboshop
+    component: frontend
+    version: v1
+  ports:
+    - protocol: tcp
+      port: 80 #service port
+      targetPort: 80 #container port
+---
+apiVersion: v1
+kind: Pod
+metadata:
+  name: pod-service
+  labels:
+    app: my-app
+    project: roboshop
+    component: frontend
+    version: v1
+spec:
+  containers:
+    - name: nginx
+      image: nginx:1.26
+      ports:
+        - containerPort: 80
+
+# cluser ip ( default within the namespace)
