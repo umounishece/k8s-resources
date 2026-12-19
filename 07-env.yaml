@@ -3,8 +3,8 @@ kind: Pod
 metadata:
   name: environment-demo
   tier: frontend
-labels:
-annotations:
+  labels:
+  annotations:
 spec:
   containers:
     - name: nginx
