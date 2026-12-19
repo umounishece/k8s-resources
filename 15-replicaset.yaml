@@ -1,0 +1,21 @@
+apiVersion: v1
+kind: ReplicaSet
+metadata:
+  name: frontend
+  labels:
+    app: guestbook
+    tier: frontend
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      tier: frontend
+  # pod definition
+  template:
+    metadata:
+    labels:
+      tier: frontend
+    spec:
+      containers:
+      - name: nginx
+        image: nginx:1.26
