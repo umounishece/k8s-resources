@@ -14,10 +14,10 @@
         image: #mandatory
         ports: 
           - containerPort: #mandatory
-        resources:
-          limits:
+        resources: 
+          limits: #upperbound
             cpu:
             memory:
-          requests:
+          requests: #lowerbound
             cpu:
             memory:
