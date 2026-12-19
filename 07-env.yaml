@@ -1,0 +1,20 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: environment-demo
+  tier: frontend
+labels:
+annotations:
+spec:
+  conatiners:
+    - name: nginx
+      image: nginx:1.26
+      ports:
+        - containerPort: 80
+      env:
+        - name: course
+          value: k8s
+        - name: trainers
+          value: "2"
+        - name: duration
+          value: "2 weeks"
