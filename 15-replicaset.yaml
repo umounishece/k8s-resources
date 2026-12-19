@@ -10,11 +10,13 @@ spec:
   selector:
     matchLabels:
       tier: frontend
+      app: guestbook
   # pod definition
   template:
     metadata:
     labels:
       tier: frontend
+      app: guestbook
     spec:
       containers:
       - name: nginx
