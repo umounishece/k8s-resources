@@ -17,5 +17,5 @@ spec:
     ports:
       - containerPort: 80
   - name: almalinux
-      image: almalinux:9
-      command: ["sleep", "3600"]
+    image: almalinux:9
+    command: ["sleep", "3600"]
