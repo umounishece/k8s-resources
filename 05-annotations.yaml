@@ -16,3 +16,6 @@ spec:
     image: nginx:1.26
     ports:
       - containerPort: 80
+  - name: almalinux
+      image: almalinux:9
+      command: ["sleep", "3600"]
