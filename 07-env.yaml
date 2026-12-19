@@ -10,11 +10,11 @@ spec:
     - name: nginx
       image: nginx:1.26
       ports:
-        - containerPort: 80
+      - containerPort: 80
       env:
-        - name: course
-          value: k8s
-        - name: trainers
-          value: "2"
-        - name: duration
-          value: "2 weeks"
+      - name: course
+        value: k8s
+      - name: trainers
+        value: "2"
+      - name: duration
+        value: "2 weeks"

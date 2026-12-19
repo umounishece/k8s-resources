@@ -10,7 +10,7 @@ spec:
     - name: nginx
       image: nginx:1.26
       ports:
-        - containerPort: 80
+      - containerPort: 80
       envFrom:
-        - configMapRef:
-            name: my-configmap
+      - configMapRef:
+          name: my-configmap
